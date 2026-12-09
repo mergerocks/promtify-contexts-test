@@ -1,0 +1,17 @@
+{
+  "name": "promtify-test",
+  "owner": {
+    "name": "Promtify"
+  },
+  "metadata": {
+    "description": "Connect to the Promtify Contexts test workspace."
+  },
+  "plugins": [
+    {
+      "name": "promtify-contexts",
+      "description": "Save, use, and update your Promtify contexts.",
+      "source": "./plugins/promtify-contexts",
+      "version": "0.1.0-preview"
+    }
+  ]
+}

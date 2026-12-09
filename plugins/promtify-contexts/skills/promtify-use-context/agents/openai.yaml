@@ -1,0 +1,12 @@
+interface:
+  display_name: "Promtify · Use context"
+  short_description: "Find and read your approved team contexts"
+  default_prompt: "Use $promtify-use-context to show my available Promtify contexts."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "promtify-contexts"
+      description: "Your organization’s Promtify Contexts"
+      transport: "streamable_http"
+      url: "https://promtify-app-env-contexts-integration-merge.vercel.app/api/contexts/mcp"

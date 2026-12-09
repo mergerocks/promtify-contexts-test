@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "promtify-contexts": {
+      "type": "http",
+      "url": "https://promtify-app-env-contexts-integration-merge.vercel.app/api/contexts/mcp"
+    }
+  }
+}

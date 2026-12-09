@@ -1,0 +1,12 @@
+interface:
+  display_name: "Promtify · Update context"
+  short_description: "Review and publish a new context version"
+  default_prompt: "Use $promtify-update-context to review an update to an existing Promtify context."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "promtify-contexts"
+      description: "Your organization’s Promtify Contexts"
+      transport: "streamable_http"
+      url: "https://promtify-app-env-contexts-integration-merge.vercel.app/api/contexts/mcp"
