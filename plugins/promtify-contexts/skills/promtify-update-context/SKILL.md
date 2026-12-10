@@ -2,7 +2,7 @@
 name: promtify-update-context
 description: Apply requested changes to an existing Promtify context as a new version while preserving its history and sharing.
 metadata:
-  version: "0.2.0-preview"
+  version: "0.2.1-preview"
 ---
 
 # Update context

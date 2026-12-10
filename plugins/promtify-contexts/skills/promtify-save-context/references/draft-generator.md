@@ -1,4 +1,4 @@
-# Context Markdown generator · 0.2.0-preview
+# Context Markdown generator · 0.2.1-preview
 
 Based on the repository's compact v1 proposal. This is a client-side draft generator, not a registered MCP prompt or a production-approved Master Prompt.
 

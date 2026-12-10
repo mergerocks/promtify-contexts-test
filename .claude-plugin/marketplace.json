@@ -11,7 +11,7 @@
       "name": "promtify-contexts",
       "description": "Save, use, and update your Promtify contexts.",
       "source": "./plugins/promtify-contexts",
-      "version": "0.2.0-preview"
+      "version": "0.2.1-preview"
     }
   ]
 }

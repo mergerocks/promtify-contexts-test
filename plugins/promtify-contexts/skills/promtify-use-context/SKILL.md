@@ -2,7 +2,7 @@
 name: promtify-use-context
 description: Find and use an approved Promtify Context or Folder for a task, saving exact Markdown versions locally when file access is available. Use for retrieving team context; metadata-only requests stay free and never trigger a download.
 metadata:
-  version: "0.2.0-preview"
+  version: "0.2.1-preview"
 ---
 
 # Use context
