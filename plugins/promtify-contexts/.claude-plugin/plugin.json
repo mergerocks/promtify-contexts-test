@@ -2,7 +2,7 @@
   "name": "promtify-contexts",
   "displayName": "Promtify Contexts",
   "description": "Save, use, and update your Promtify contexts.",
-  "version": "0.1.0-preview",
+  "version": "0.2.0-preview",
   "author": {
     "name": "Promtify"
   }

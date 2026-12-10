@@ -1,7 +1,7 @@
 interface:
   display_name: "Promtify · Update context"
-  short_description: "Review and publish a new context version"
-  default_prompt: "Use $promtify-update-context to review an update to an existing Promtify context."
+  short_description: "Publish changes to a context"
+  default_prompt: "Use $promtify-update-context to apply my changes as a new version of this Promtify context."
 
 dependencies:
   tools:

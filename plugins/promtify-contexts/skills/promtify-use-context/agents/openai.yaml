@@ -1,7 +1,7 @@
 interface:
   display_name: "Promtify · Use context"
-  short_description: "Find and read your approved team contexts"
-  default_prompt: "Use $promtify-use-context to show my available Promtify contexts."
+  short_description: "Download and use your team contexts"
+  default_prompt: "Use $promtify-use-context to download and use the Promtify context for my task."
 
 dependencies:
   tools:

@@ -1,7 +1,7 @@
 interface:
   display_name: "Promtify · Save context"
-  short_description: "Review and publish a new team context"
-  default_prompt: "Use $promtify-save-context to draft a new Promtify context from this conversation."
+  short_description: "Save a conversation to Promtify"
+  default_prompt: "Use $promtify-save-context to save this conversation to Promtify."
 
 dependencies:
   tools:

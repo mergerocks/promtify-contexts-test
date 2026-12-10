@@ -16,10 +16,10 @@ When the connector shows **Connected**, start a new chat and ask Claude to work 
 | Skill | Try it |
 | --- | --- |
 | Use | “Use our onboarding context to plan a new teammate’s first day.” |
-| Save | “Draft a team context from this conversation and show it to me for review.” |
+| Save | “Save the decisions from this conversation in our Team folder in Promtify.” |
 | Update | “Update our onboarding context with today’s decisions and show me the changes.” |
 
-To check the connection for free, ask Claude to list the titles of the contexts you can access. An empty list is a valid result for an empty workspace. Downloading or publishing uses credits, and the skill asks for approval before each paid action.
+To check the connection for free, ask Claude to list the titles of the contexts you can access. An empty list is a valid result for an empty workspace. A direct Save, Update, or fresh download uses one workspace credit. Save returns a link to the published context. Ask for a draft first if you want to review it before publication.
 
 ## Install from the terminal in Claude Code
 
